@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/aralikli-tekrar/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 # Herhangi Bir Şeyi (aşağı yukarı) Sonsuza Kadar Nasıl Hatırlarsın?
 
 Aralıklı tekrar, unutma eğrisi ve Leitner kutusu üzerine etkileşimli çizgi öykü. Nicky Case'in [How To Remember Anything Forever-ish](https://ncase.me/remember/) (2018) çalışmasının Türkçe uyarlaması.
