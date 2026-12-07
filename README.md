@@ -1,5 +1,5 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/aralikli-tekrar/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(7 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/aralikli-tekrar/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Herhangi Bir Şeyi (aşağı yukarı) Sonsuza Kadar Nasıl Hatırlarsın?
 
@@ -56,3 +56,11 @@ Liste özgün deponun README dosyasından alınmıştır. Özgün listede CC BY-
 
 **Paylaşım düğmeleri:** [Social Flat Rounded Rects](http://www.aha-soft.com/free-icons/) by Aha-Soft (CC BY)
 
+
+## Doğrulanmış Bilimsel Kaynaklar (DOI)
+
+1. Cepeda NJ, Pashler H, Vul E, Wixted JT, Rohrer D. Distributed practice in verbal recall tasks: A review and quantitative synthesis. *Psychol Bull*. 2006;132(3):354-380. [doi:10.1037/0033-2909.132.3.354](https://doi.org/10.1037/0033-2909.132.3.354)
+2. Roediger HL, Karpicke JD. Test-enhanced learning. *Psychol Sci*. 2006;17(3):249-255. [doi:10.1111/j.1467-9280.2006.01693.x](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+3. Karpicke JD, Blunt JR. Retrieval practice produces more learning than elaborative studying with concept mapping. *Science*. 2011;331(6018):772-775. [doi:10.1126/science.1199327](https://doi.org/10.1126/science.1199327)
+4. Kerfoot BP, ve ark. Online spaced education progress-testing of medical students. *Acad Med*. 2011;86(3):379-385. [doi:10.1097/ACM.0b013e3182087bef](https://doi.org/10.1097/ACM.0b013e3182087bef)
+5. Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving students' learning with effective learning techniques. *Psychol Sci Public Interest*. 2013;14(1):4-58. [doi:10.1177/1529100612453266](https://doi.org/10.1177/1529100612453266)

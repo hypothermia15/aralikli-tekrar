@@ -34,3 +34,8 @@ Kaynak: [ncase/remember](https://github.com/ncase/remember), commit `c42502c` (2
 - Çevirinin tamamı özgün metinle cümle cümle karşılaştırılmadı; yalnızca şüpheli görülen yerler karşılaştırıldı.
 - README'de kamu malı olarak geçen görsellerin (Rossetti, Le Sueur, NASA, Ebbinghaus) lisans durumu tek tek denetlenmedi.
 - Sayfadaki Anki, SuperMemo, NimbleNotes ve Mnemosyne bağlantılarının güncelliği denetlenmedi.
+
+## 7 Aralık 2026 Güncellemesi
+
+- **Çevrimdışı PWA & Erişilebilirlik:** `manifest.webmanifest`, `sw.js`, `role="main"`, 10 görsel için eksik `alt` metinleri ve `CITATION.cff` eklendi.
+- **Ayrı Kanıt Notu (5 DOI):** Özgün çizgi anlatının sonuna aralıklı tekrar ve aktif geri getirme literatüründen 5 doğrulanmış kaynak (`10.1037/0033-2909.132.3.354`, `10.1111/j.1467-9280.2006.01693.x`, `10.1126/science.1199327`, `10.1097/ACM.0b013e3182087bef`, `10.1177/1529100612453266`) bağımsız bir kutu olarak eklendi.
