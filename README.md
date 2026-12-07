@@ -7,6 +7,8 @@ Aralıklı tekrar, unutma eğrisi ve Leitner kutusu üzerine etkileşimli çizgi
 
 **Canlı sayfa:** https://hypothermia15.github.io/aralikli-tekrar/
 
+[![Aralıklı Tekrar Önizleme](og-image.jpg)](https://hypothermia15.github.io/aralikli-tekrar/)
+
 - Yazan, çizen, programlayan: [Nicky Case](https://ncase.me/)
 - Türkçe çeviri: Oğul Can Yurdakul
 - Uyarlama: Doç. Dr. Miraç Barış Usta (Kasım 2026)
