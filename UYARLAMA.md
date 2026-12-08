@@ -40,3 +40,7 @@ Kaynak: [ncase/remember](https://github.com/ncase/remember), commit `c42502c` (2
 - **Çevrimdışı PWA & Erişilebilirlik:** `manifest.webmanifest`, `sw.js`, `role="main"`, 10 görsel için eksik `alt` metinleri ve `CITATION.cff` eklendi.
 - **Ayrı Kanıt Notu (5 DOI):** Özgün çizgi anlatının sonuna aralıklı tekrar ve aktif geri getirme literatüründen 5 doğrulanmış kaynak (`10.1037/0033-2909.132.3.354`, `10.1111/j.1467-9280.2006.01693.x`, `10.1126/science.1199327`, `10.1097/ACM.0b013e3182087bef`, `10.1177/1529100612453266`) bağımsız bir kutu olarak eklendi.
 - **Üst Gezinme ve Giriş Pusulası:** Çizgi panellere dokunulmadan sayfa üstüne bölüm kısayolları (`#1`, `#2`, `#3`, `#at-kanit-baslik`) ve *"Bu ne · Kimin için · Nasıl kullanılır · Sınır"* yönlendirme şeridi eklendi.
+
+## 8 Aralık 2026 Görsel Güncellemesi
+
+- Özgün çizgi panellere dokunulmadan uyarlayanın üst giriş pusulasına (`assets/img/kapak-levha.jpg`) ve Open Graph kartına (`og-image.png`) Leitner kart kutusu, kum saati ve Ebbinghaus aralıklı tekrar eğrisini gösteren editoryal kapak levhası eklendi.

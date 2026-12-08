@@ -43,21 +43,23 @@ Good luck, and many thanks again!
 	<!-- Sharing Card Stuff -->
 	<meta itemprop="name" content="Herhangi Bir Şeyi (aşağı yukarı) Sonsuza Kadar Nasıl Hatırlarsın?"> <!-- TRANSLATE "content" -->
 	<meta itemprop="description" content="bellek sanatı ve bilimi üzerine etkileşimli bir çizgi öykü"> <!-- TRANSLATE "content" -->
-	<meta itemprop="image" content="https://hypothermia15.github.io/aralikli-tekrar/sharing/thumbnail.png">
+	<meta itemprop="image" content="https://hypothermia15.github.io/aralikli-tekrar/og-image.png">
 
 	<meta name="twitter:title" content="Herhangi Bir Şeyi (aşağı yukarı) Sonsuza Kadar Nasıl Hatırlarsın?"> <!-- TRANSLATE "content" -->
 	<meta name="twitter:description" content="bellek sanatı ve bilimi üzerine etkileşimli bir çizgi öykü"> <!-- TRANSLATE "content" -->
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:site" content="@ncasenmare">
 	<meta name="twitter:creator" content="@ncasenmare">
-	<meta name="twitter:image" content="https://hypothermia15.github.io/aralikli-tekrar/sharing/thumbnail.png">
+	<meta name="twitter:image" content="https://hypothermia15.github.io/aralikli-tekrar/og-image.png">
 
 	<meta property="og:title" content="Herhangi Bir Şeyi (aşağı yukarı) Sonsuza Kadar Nasıl Hatırlarsın?"> <!-- TRANSLATE "content" -->
 	<meta property="og:description" content="bellek sanatı ve bilimi üzerine etkileşimli bir çizgi öykü"> <!-- TRANSLATE "content" -->
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://hypothermia15.github.io/aralikli-tekrar/">
 	<link rel="canonical" href="https://hypothermia15.github.io/aralikli-tekrar/">
-	<meta property="og:image" content="https://hypothermia15.github.io/aralikli-tekrar/sharing/thumbnail.png">
+	<meta property="og:image" content="https://hypothermia15.github.io/aralikli-tekrar/og-image.png">
+	<meta property="og:image:width" content="1200">
+	<meta property="og:image:height" content="630">
 	<meta property="og:locale" content="tr_TR">
 	<meta name="theme-color" content="#111111">
 
@@ -74,10 +76,12 @@ Good luck, and many thanks again!
 	.at-linkler{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 	.at-hap{display:inline-flex;align-items:center;min-height:38px;padding:5px 11px;border-radius:999px;background:#242424;color:#f2f2f2;border:1px solid #3c3c3c;text-decoration:none;font-size:12.5px;white-space:nowrap}
 	.at-hap:hover{border-color:#ffd56b;color:#fff}
-	.at-pusula{background:#181818;border-bottom:1px solid #2a2a2a;font:13px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#d6d6d6}
-	.at-pusula-ic{max-width:960px;margin:0 auto;padding:8px 14px}
+	.at-pusula{background:#181818;border-bottom:1px solid #2a2a2a;font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#d6d6d6}
+	.at-pusula-ic{max-width:960px;margin:0 auto;padding:10px 14px;display:grid;grid-template-columns:minmax(0,1.55fr) 230px;gap:14px;align-items:center}
 	.at-pusula b{color:#ffe08a}
-	@media (max-width:760px){.at-hap{min-height:42px;font-size:13px}}
+	.at-kapak{margin:0;border-radius:9px;overflow:hidden;border:1px solid #3a3a3a;background:#faf5e9}
+	.at-kapak img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+	@media (max-width:760px){.at-hap{min-height:42px;font-size:13px}.at-pusula-ic{grid-template-columns:1fr}}
 	</style>
 
   <meta name="robots" content="index, follow, noai, noimageai">
@@ -101,10 +105,13 @@ Good luck, and many thanks again!
 </nav>
 <aside class="at-pusula" aria-label="Uyarlayanın giriş özeti">
   <div class="at-pusula-ic">
-    <b>Bu ne?</b> Bellek, unutma eğrisi ve aralıklı tekrar üzerine etkileşimli çizgi rehber (Nicky Case, CC0; TR çeviri: Oğul Can Yurdakul) ·
-    <b>Kimin için?</b> Öğrenciler, uzmanlık öğrencileri ve eğiticiler ·
-    <b>Nasıl kullanılır?</b> Aşağı kaydırıp bilgi kartlarını yanıtlayın ve kutular arasında taşıyın ·
-    <b>Sınır:</b> Eğitim amaçlıdır; klinik bellek değerlendirmesi değildir ve hiçbir veri kaydedilmez.
+    <div>
+      <b>Bu ne?</b> Bellek, unutma eğrisi ve aralıklı tekrar üzerine etkileşimli çizgi rehber (Nicky Case, CC0; TR çeviri: Oğul Can Yurdakul) ·
+      <b>Kimin için?</b> Öğrenciler, uzmanlık öğrencileri ve eğiticiler ·
+      <b>Nasıl kullanılır?</b> Aşağı kaydırıp bilgi kartlarını yanıtlayın ve kutular arasında taşıyın ·
+      <b>Sınır:</b> Eğitim amaçlıdır; klinik bellek değerlendirmesi değildir ve hiçbir veri kaydedilmez.
+    </div>
+    <figure class="at-kapak"><img src="assets/img/kapak-levha.jpg" width="1200" height="675" alt="Leitner kart kutusu, kum saati ve Ebbinghaus aralıklı tekrar eğrisi levhası" loading="eager" decoding="async"></figure>
   </div>
 </aside>
 

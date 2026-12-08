@@ -1,10 +1,11 @@
 'use strict';
-const CACHE = 'aralikli-tekrar-v3';
+const CACHE = 'aralikli-tekrar-v4';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./favicon.png",
+  "./assets/img/kapak-levha.jpg",
   "./css/comic.css",
   "./js/comic.js",
   "./translations.txt"
