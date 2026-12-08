@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'aralikli-tekrar-v4';
+const CACHE = 'aralikli-tekrar-v5';
 const CORE = [
   "./",
   "./index.html",
