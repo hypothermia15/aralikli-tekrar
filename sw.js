@@ -1,9 +1,12 @@
 'use strict';
-const CACHE = 'aralikli-tekrar-v5';
+const CACHE = 'aralikli-tekrar-v6';
 const CORE = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
+  "./atlas-bilim.css?v=1",
+  "./atlas-veri.js?v=1",
+  "./atlas-bilim.js?v=1",
   "./favicon.png",
   "./assets/img/kapak-levha.jpg",
   "./css/comic.css",

@@ -44,3 +44,8 @@ Kaynak: [ncase/remember](https://github.com/ncase/remember), commit `c42502c` (2
 ## 8 Aralık 2026 Görsel Güncellemesi
 
 - Özgün çizgi panellere dokunulmadan uyarlayanın üst giriş pusulasına (`assets/img/kapak-levha.jpg`) ve Open Graph kartına (`og-image.png`) Leitner kart kutusu, kum saati ve Ebbinghaus aralıklı tekrar eğrisini gösteren editoryal kapak levhası eklendi.
+
+### 11 Aralık 2026 — Ruhsal Gelişim Atlası Bilimsel Eki ve GitHub Pro Yönetişimi
+- Özgün etkileşimli deneyime dokunmadan izole `atlas-bilim.css`, `atlas-veri.js` ve `atlas-bilim.js` modülü eklendi.
+- Açık / Sepya / Koyu okuma temaları, `A− / Aa / A+` yazı ölçeği, `/` ve `Ctrl+K` anlık arama, 6 gelişimsel/nörobiyolojik derinlik kartı, 3 kurgusal ÇRS eğitim vakası ve **20 PubMed/Crossref doğrulamalı DOI** kütüphanesi bütünleştirildi.
+- `.github/CODEOWNERS`, `.github/copilot-instructions.md` ve otomatik bütünlük doğrulama CI akışı (`.github/workflows/dogrulama.yml`) eklendi.
