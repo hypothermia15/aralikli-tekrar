@@ -1,5 +1,5 @@
 > [!TIP]
-> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/aralikli-tekrar/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
+> **Sitede:** [miracbarisusta.com/aralikli-tekrar](https://miracbarisusta.com/aralikli-tekrar/) · **GitHub Pages (en güncel sürüm):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/aralikli-tekrar/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler)
 
 # Herhangi Bir Şeyi (aşağı yukarı) Sonsuza Kadar Nasıl Hatırlarsın?
 
@@ -7,7 +7,7 @@ Aralıklı tekrar, unutma eğrisi ve Leitner kutusu üzerine etkileşimli çizgi
 
 **Canlı sayfa:** https://hypothermia15.github.io/aralikli-tekrar/
 
-[![Aralıklı Tekrar Önizleme](og-image.png)](https://hypothermia15.github.io/aralikli-tekrar/)
+[![Aralıklı Tekrar Önizleme](og-image.png)](https://miracbarisusta.com/aralikli-tekrar/)
 
 - Yazan, çizen, programlayan: [Nicky Case](https://ncase.me/)
 - Türkçe çeviri: Oğul Can Yurdakul
