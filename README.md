@@ -5,7 +5,7 @@
 
 Aralıklı tekrar, unutma eğrisi ve Leitner kutusu üzerine etkileşimli çizgi öykü. Nicky Case'in [How To Remember Anything Forever-ish](https://ncase.me/remember/) (2018) çalışmasının Türkçe uyarlaması.
 
-**Canlı sayfa:** https://hypothermia15.github.io/aralikli-tekrar/
+**Canlı sayfa:** https://miracbarisusta.com/aralikli-tekrar/ (GitHub Pages'te en güncel sürüm: https://hypothermia15.github.io/aralikli-tekrar/)
 
 [![Aralıklı Tekrar Önizleme](og-image.png)](https://miracbarisusta.com/aralikli-tekrar/)
 
