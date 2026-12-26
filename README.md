@@ -19,7 +19,7 @@ Sayfa eğitim amaçlıdır. Başlıktaki "sonsuza kadar" yazarın şakasıdır. 
 
 ## Lisans
 
-Özgün İngilizce çalışma [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malına bırakılmıştır; Türkçe çeviri ve 2026 eğitim eklemeleri © Doç. Dr. Miraç Barış Usta telif korumasındadır ([LICENSE](LICENSE)). Aşağıdaki üçüncü taraf varlıkların bir bölümü atıf gerektirir (CC BY); atıflar bu listede korunmuştur.
+Özgün İngilizce çalışma [Creative Commons Zero (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) ile kamu malına bırakılmıştır; Türkçe çeviri ve 2026 eğitim eklemeleri © Doç. Dr. Miraç Barış Usta telif korumasındadır (üst lisans: [LICENSE](LICENSE), uyarlama telifi: [NOTICE.md](NOTICE.md)). Aşağıdaki üçüncü taraf varlıkların bir bölümü atıf gerektirir (CC BY); atıflar bu listede korunmuştur.
 
 ## Ses ve görsel kaynakları
 
